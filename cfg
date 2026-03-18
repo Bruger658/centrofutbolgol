@@ -1,0 +1,7 @@
+echo "# centrofutbolgol" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin git@github.com:Bruger658/centrofutbolgol.git
+ git push -u origin main
